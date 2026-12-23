@@ -4,9 +4,9 @@ run-name: ${{ github.actor }} - ${{ github.ref_name }} - ${{ github.sha }}
 
 on:
   push:
-    branches: ["your_name"]
+    branches: ["dmytro"]
   pull_request:
-    branches: ["your_name"]
+    branches: ["dmytro"]
 
 env:
   PythonVersion: 3.8
@@ -64,7 +64,7 @@ jobs:
 
   docker-ci:
     runs-on: ubuntu-latest
-    if: ${{ github.ref_name == 'your_name' }}
+    if: ${{ github.ref_name == 'dmytro' }}
     needs: python-ci
     steps:
       - name: Download python artifacts
